@@ -1,0 +1,29 @@
+# Build outputs & binaries
+bin/
+obj/
+*.apk
+*.apk.idsig
+*.so
+*.dex
+*.class
+*.jar
+*.bak
+*.keystore
+
+# Reverse engineering build artifacts & decompiled binaries
+reverse-engineer-speech-interaction/SpeechInteractionManager_Smali/
+reverse-engineer-speech-interaction/SIM_decompiled/
+reverse-engineer-speech-interaction/decompiled_src/
+reverse-engineer-speech-interaction/live-*/
+reverse-engineer-speech-interaction/temp_pushAudioSource.smali
+
+# Subproject build outputs
+custom-voice-assistant/*/bin/
+custom-voice-assistant/*/obj/
+echo-dot-assistant/bin/
+echo-dot-assistant/obj/
+
+# Amazon proprietary native libraries must be obtained locally and never shared.
+reverse-engineer-speech-interaction/**/*.so
+reverse-engineer-speech-interaction/*.so
+reverse-engineer-speech-interaction/local-native-libs/

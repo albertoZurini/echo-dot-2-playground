@@ -1,0 +1,7 @@
+downloaded_models/
+bin/
+downloaded_models/
+obj/
+libs/
+src/com/custom/assistant/R.java
+debug.keystore

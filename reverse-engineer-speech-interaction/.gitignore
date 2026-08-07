@@ -1,0 +1,22 @@
+# Binaries and decompiled artifacts
+*.apk
+*.apk.idsig
+*.so
+*.dex
+*.class
+*.jar
+*.bak
+*.keystore
+
+# Directories
+SIM_decompiled/
+SpeechInteractionManager_Smali/
+decompiled_src/
+live-*/
+lib/
+bin/
+obj/
+
+# Temporary files
+temp_pushAudioSource.smali
+

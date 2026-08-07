@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.custom.wakeword">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Required by Amazon's native wakeword recorder, which opens source 1999 (HOTWORD). -->
+    <uses-permission android:name="android.permission.CAPTURE_AUDIO_HOTWORD" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <application android:label="Custom Wake Word" android:allowBackup="false">
+        <service android:name=".WakeWordDetectorService" android:exported="true" />
+        <service android:name=".AudioProviderService" android:process=":audio" android:exported="false" />
+        <receiver android:name=".BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
